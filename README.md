@@ -148,13 +148,13 @@ object Mohamed : Developer {
 
 <div align="center">
   <a href="https://github.com/mohamedmzd0/safe-dns">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=safe-dns&theme=tokyonight&hide_border=true" />
+    <img src="https://raw.githubusercontent.com/mohamedmzd0/mohamedmzd0/main/assets/cards/safe-dns.svg" width="400" alt="safe-dns" />
   </a>
   <a href="https://github.com/mohamedmzd0/MDownload-Manager">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=MDownload-Manager&theme=tokyonight&hide_border=true" />
+    <img src="https://raw.githubusercontent.com/mohamedmzd0/mohamedmzd0/main/assets/cards/myidm.svg" width="400" alt="MyIDM Download Manager" />
   </a>
-  <a href="https://github.com/mohamedmzd0/portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=portfolio&theme=tokyonight&hide_border=true" />
+  <a href="https://mohamed-eldeeb.web.app">
+    <img src="https://raw.githubusercontent.com/mohamedmzd0/mohamedmzd0/main/assets/cards/portfolio.svg" width="400" alt="Portfolio" />
   </a>
 </div>
 
@@ -165,11 +165,6 @@ object Mohamed : Developer {
 <div align="center">
 
 <!-- Auto dark/light theme -->
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://github-readme-stats.vercel.app/api?username=mohamedmzd0&include_all_commits=true&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=mohamedmzd0&include_all_commits=true&count_private=true&show_icons=true&theme=default&hide_border=true&rank_icon=github" />
-  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mohamedmzd0&show_icons=true" />
-</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)"  srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedmzd0&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=mohamedmzd0&layout=compact&langs_count=8&theme=default&hide_border=true" />
@@ -187,10 +182,6 @@ object Mohamed : Developer {
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohamedmzd0&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-
-### 🏆 Trophies
-
-<img src="https://github-profile-trophy.vercel.app/?username=mohamedmzd0&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 
 </div>
 
