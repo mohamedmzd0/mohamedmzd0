@@ -200,6 +200,7 @@ object Mohamed : Developer {
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
+1. 🚀 Published release [MdDownloadManager V1](https://github.com/mohamedmzd0/MDownload-Manager/releases/tag/v1.0.0) in [mohamedmzd0/MDownload-Manager](https://github.com/mohamedmzd0/MDownload-Manager)
 <!--END_SECTION:activity-->
 
 ---
