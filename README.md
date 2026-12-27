@@ -45,8 +45,9 @@ object Mohamed : Developer {
 
 | | Project | What |
 |---|---|---|
-| 🏎️ | [**Street Sultan (سلطان الشوارع)**](https://play.google.com/store/apps/details?id=com.mohamedmzd.streetsultan) | Unity street racing game for Android — Arabic & English, Egyptian-voiced drivers |
+| 🏎️ | [**Sultan Racing (سلطان السباق)**](https://play.google.com/store/apps/details?id=com.mohamedmzd.streetsultan) | Unity street racing game for Android — Arabic & English, Egyptian-voiced drivers |
 | 📿 | [**ذكر (Zikr)**](https://play.google.com/store/apps/details?id=com.mohamedabdelaziz.dailyquran) | Quran, azkar, prayer times, Qibla & tasbeeh — 20K+ users, ~1K daily active, ⭐ 4.5 |
+| ⬇️ | [**MyIDM — Download Manager**](https://github.com/mohamedmzd0/MDownload-Manager) | Free Windows download manager — multi-connection, pause/resume, Chrome & Edge integration, Arabic & English |
 | 🛡️ | [**safe-dns**](https://github.com/mohamedmzd0/safe-dns) | Open-source DNS blocker for ads & harmful sites (AdGuard Home + Docker) |
 | 🛒 | **Mahalaty (محلاتي)** | Single & multi-vendor e-commerce app |
 | 🎤 | **Tech talks** | Presentations on Android & Flutter internals |
@@ -60,9 +61,9 @@ object Mohamed : Developer {
 <table>
   <tr>
     <td align="center" width="50%">
-      <h3>🏎️ Street Sultan<br/>سلطان الشوارع</h3>
+      <h3>🏎️ Sultan Racing<br/>سلطان السباق</h3>
       <p>Street racing game built with Unity — real cars, 15 level challenges, Arabic &amp; English with Egyptian-voiced drivers.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.mohamedmzd.streetsultan"><img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get Street Sultan on Google Play"/></a>
+      <a href="https://play.google.com/store/apps/details?id=com.mohamedmzd.streetsultan"><img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get Sultan Racing on Google Play"/></a>
     </td>
     <td align="center" width="50%">
       <img src="https://play-lh.googleusercontent.com/0siVZ4ewzoMr0vZmOMmERcRXkSOzgy1GdSxAW1tK4kUDasZ2xGKOYg_RNZmBScfXC3VjMkYJUvcCHfygqBm4=w120" width="72" alt="Zikr icon"/>
@@ -78,16 +79,33 @@ object Mohamed : Developer {
 <summary><b>📿 ذكر — screenshots</b></summary>
 <br/>
 <p align="center">
-  <img src="https://play-lh.googleusercontent.com/gouZVe8fY8cVQ3OrGpNIm4L5zdd7SCbc7CyANbBl08Dgkn2OcPnQ6wheav8ZNU1OVT3uau9RCgobzM0INOxSeq4=w300" width="150" alt="Zikr screenshot 1"/>
-  <img src="https://play-lh.googleusercontent.com/bpgihjW8MHi4r9uzTiLO2s7yT8S-FDfu1SnAFIMJ3KetPbIyiz3Uiu_GFVXgaKIN-sCSbYAbzpTOWax8yU60qfo=w300" width="150" alt="Zikr screenshot 2"/>
-  <img src="https://play-lh.googleusercontent.com/dtkNSciC9GK9xKsmbg48dslTwQOARXvRWzQ_0kBfTyusFdbTOYvNjC8HUyHdR5y0XPjKkIRDLwqah0Ttc7o0I6c=w300" width="150" alt="Zikr screenshot 3"/>
-  <img src="https://play-lh.googleusercontent.com/39lZ7ofGkqmc8BnAbA8RRvkz8548QCkwAV-chjZ-PKLwpNWZ4FjZcvNTCfrNOKm65xa9tET1xC9dc_u35EqC=w300" width="150" alt="Zikr screenshot 4"/>
-  <img src="https://play-lh.googleusercontent.com/0SpOhHy9uHNBuOWkqjVgzejb1o4sESFlhbBCEQo__FhAukK1YB0w4qM1x7M0CfLhdMnN4I1lax81b55408z4Lg=w300" width="150" alt="Zikr screenshot 5"/>
-  <img src="https://play-lh.googleusercontent.com/scseEWzwVn4eLAqvDBNnw_cgudOXpd5RywHAJG578leZgzEC-Lpcu4aim9weKkAnpLWpTHAT1kle9w-DLLFRrqA=w300" width="150" alt="Zikr screenshot 6"/>
-  <img src="https://play-lh.googleusercontent.com/kimwFwnWjS29XcWEJDf_P5iuEyAOBxqzckJUdUHVa0wDbZqUrMrFaRxqguMgnUcakZlcsUCvuasWTRzye0fRHw=w300" width="150" alt="Zikr screenshot 7"/>
-  <img src="https://play-lh.googleusercontent.com/GOggsMfy24603M5h8TRF4rrdhAFsF0EkQF18XR0COtKKJR4XFil4Sa2cQxtOrp1_amUA-Ry6DT_mdAFI84fZfw=w300" width="150" alt="Zikr screenshot 8"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphYGXfHKbIxTU5yWMqT4E21mH6Y-eQYagwgCC2ZWD60NH6uMEhMK1Y7ZjKNTjg5jWsvIf0cUYSB-IgVpRmPJNOD_pNPI-p4=w300" width="150" alt="Zikr — Home screen"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZyD1IfhHZN-zixzSWzHrI5eDrd3ebnhuOQKPFZM9-Jj49iNNByGSvSLWdJERkUMGo33KE2qmA8vvODaB1_BL3zVragiw=w300" width="150" alt="Zikr — Madani mushaf with ayah tools"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphbO-wiaq6qhID066YL-UXUXMUO67a7WCsusXTyqQVuPFblNcRt92d-nQ97amqoJz0cVs5AbC4LAwazqemGAKr2086zvnQ=w300" width="150" alt="Zikr — Quran text search"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZ3yCa4soViNmcg0gdF_1QW7Iiu0C2osvXw42kUstiG5rjZ6Tb5EhWFMLOruxS8S8pk53hwUXTt3JurdUbDycr0rBXpUtUc=w300" width="150" alt="Zikr — Prayer times and adhan"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZTC25q8PH8n_9Jf-tQtO9tLlx-pRrBD17D1tH936m2nWPDxjboNLrlhpKgSnQxv8dgoIxFCoYEhLmXE_wuzBUolsVZPA=w300" width="150" alt="Zikr — Azkar and tasbeeh"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphah2eXhPqpaB6Sh5SpLfQ3HKlPQCY1XIrAXdHfAHHsaWsDH5HPOeb9wdwes4swror1_mgvXyBoFA2aUkGu3BWgTfXnfdOs=w300" width="150" alt="Zikr — Quran audio"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZPxgkMPtj90xPH5uKUW6CU0TGsKCf5VWe50lshZ5BcuUSYu3npnXuyIsAlQh-k4paXQQhmq9-FG_LAFyVWjw6RqRpg53k=w300" width="150" alt="Zikr — Group khatma"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZWVpTqohEqhMGiD-46whemyy0DpJ31gHJ74rQTQIglyEG76dtj8sSJzbh-kWHhzNPno0BJ0F-vzpfLY-PkPhqwmrmfH1E=w300" width="150" alt="Zikr — More features"/>
 </p>
 </details>
+
+</div>
+
+---
+
+### 💻 Desktop App
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/mohamedmzd0/MDownload-Manager/main/docs/brand/logo-512.png" width="72" alt="MyIDM icon"/>
+<h3>⬇️ MyIDM — Download Manager for Windows</h3>
+<p>Free, no ads, no account · up to 16 connections per file · pause &amp; resume even after a restart · queue &amp; speed limit · video &amp; MP3 downloads · Chrome / Edge extension · Arabic &amp; English</p>
+<p>
+  <a href="https://github.com/mohamedmzd0/MDownload-Manager/releases/latest"><img src="https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge" alt="Download MyIDM for Windows"/></a>
+  <a href="https://github.com/mohamedmzd0/MDownload-Manager"><img src="https://img.shields.io/badge/Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="MyIDM source code"/></a>
+</p>
+<img src="https://raw.githubusercontent.com/mohamedmzd0/MDownload-Manager/main/docs/screenshot-main.png" width="600" alt="MyIDM main window"/>
 
 </div>
 
@@ -131,6 +149,9 @@ object Mohamed : Developer {
 <div align="center">
   <a href="https://github.com/mohamedmzd0/safe-dns">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=safe-dns&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/mohamedmzd0/MDownload-Manager">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=MDownload-Manager&theme=tokyonight&hide_border=true" />
   </a>
   <a href="https://github.com/mohamedmzd0/portfolio">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=mohamedmzd0&repo=portfolio&theme=tokyonight&hide_border=true" />
