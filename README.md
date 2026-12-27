@@ -9,7 +9,11 @@
   <a href="https://www.linkedin.com/in/mohamedabdelazizeldeeb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mohamedmzd0@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://api.whatsapp.com/send?phone=201016912038"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="https://mohamedmzd0.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://mohamed-eldeeb.web.app"><img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+</p>
+
+<p>
+  🌐 <a href="https://mohamed-eldeeb.web.app"><b>mohamed-eldeeb.web.app</b></a>
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=mohamedmzd0&label=Profile%20views&color=1F6FEB&style=flat-square" alt="Profile views" />
