@@ -17,7 +17,6 @@
 </p>
 
 <img src="https://komarev.com/ghpvc/?username=mohamedmzd0&label=Profile%20views&color=1F6FEB&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/mohamedmzd0?label=Followers&style=flat-square&color=3DDC84&logo=github" alt="Followers" />
 <img src="https://img.shields.io/badge/Open%20to-Freelance%20%26%20Collabs-orange?style=flat-square" alt="Open to work" />
 
 </div>
