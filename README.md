@@ -86,7 +86,7 @@ object Mohamed : Developer {
   <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZTC25q8PH8n_9Jf-tQtO9tLlx-pRrBD17D1tH936m2nWPDxjboNLrlhpKgSnQxv8dgoIxFCoYEhLmXE_wuzBUolsVZPA=w300" width="150" alt="Zikr — Azkar and tasbeeh"/>
   <img src="https://play-lh.googleusercontent.com/pcsb/AEecphah2eXhPqpaB6Sh5SpLfQ3HKlPQCY1XIrAXdHfAHHsaWsDH5HPOeb9wdwes4swror1_mgvXyBoFA2aUkGu3BWgTfXnfdOs=w300" width="150" alt="Zikr — Quran audio"/>
   <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZPxgkMPtj90xPH5uKUW6CU0TGsKCf5VWe50lshZ5BcuUSYu3npnXuyIsAlQh-k4paXQQhmq9-FG_LAFyVWjw6RqRpg53k=w300" width="150" alt="Zikr — Group khatma"/>
-  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZWVpTqohEqhMGiD-46whemyy0DpJ31gHJ74rQTQIglyEG76dtj8sSJzbh-kWHhzNPno0BJ0F-vzpfLY-PkPhqwmrmfH1E=w300" width="150" alt="Zikr — More features"/>
+  <img src="https://play-lh.googleusercontent.com/pcsb/AEecphZWVpTqohEqhMGiD-46whemyy0DpJ31gHJ74rQTQIglyEG76dtj8sSJzbh-kWHhzNPno0BJ0F-vzpfLY-PkPhqwmrmfH1E=w300" width="150" alt="Zikr — About: free, no ads"/>
 </p>
 </details>
 
