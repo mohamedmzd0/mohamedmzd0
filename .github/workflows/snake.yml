@@ -1,4 +1,3 @@
-# Place at: .github/workflows/snake.yml
 name: Generate contribution snake
 
 on:
