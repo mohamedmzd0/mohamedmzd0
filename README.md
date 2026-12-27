@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=6%2B+years+building+native+Android+apps;Flutter+with+Bloc%2C+GetX+%26+Clean+Architecture;Hardening+apps+with+Dart+FFI+%2B+C%2B%2B;Shipping+my+own+apps+%26+games+on+Google+Play" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3DDC84&center=true&vCenter=true&width=650&lines=8%2B+years+building+native+Android+apps;Flutter+with+Bloc%2C+GetX+%26+Clean+Architecture;Hardening+apps+with+Dart+FFI+%2B+C%2B%2B;Shipping+my+own+apps+%26+games+on+Google+Play" alt="Typing SVG" />
 
 <p>
   <a href="https://www.linkedin.com/in/mohamedabdelazizeldeeb/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -30,7 +30,7 @@ object Mohamed : Developer {
     override val role       = "Senior Mobile Developer"
     override val location   = "Egypt 🇪🇬"
     override val experience = mapOf(
-        "Android (Kotlin)" to "6+ yrs",
+        "Android (Kotlin)" to "8+ yrs",
         "Flutter (Dart)"   to "8+ mo"
     )
     override val focus = listOf(
@@ -49,7 +49,7 @@ object Mohamed : Developer {
 | | Project | What |
 |---|---|---|
 | 🏎️ | [**Sultan Racing (سلطان السباق)**](https://play.google.com/store/apps/details?id=com.mohamedmzd.streetsultan) | Unity street racing game for Android — Arabic & English, Egyptian-voiced drivers |
-| 📿 | [**ذكر (Zikr)**](https://play.google.com/store/apps/details?id=com.mohamedabdelaziz.dailyquran) | Quran, azkar, prayer times, Qibla & tasbeeh — 20K+ users, ~1K daily active, ⭐ 4.5 |
+| 📿 | [**ذكر (Zikr)**](https://play.google.com/store/apps/details?id=com.mohamedabdelaziz.dailyquran) | Quran, azkar, prayer times, Qibla & tasbeeh — 20K+ users, ~1K daily active, ⭐ 4.7 |
 | ⬇️ | [**MyIDM — Download Manager**](https://github.com/mohamedmzd0/MDownload-Manager) | Free Windows download manager — multi-connection, pause/resume, Chrome & Edge integration, Arabic & English |
 | 🛡️ | [**safe-dns**](https://github.com/mohamedmzd0/safe-dns) | Open-source DNS blocker for ads & harmful sites (AdGuard Home + Docker) |
 | 🛒 | **Mahalaty (محلاتي)** | Single & multi-vendor e-commerce app |
@@ -71,7 +71,7 @@ object Mohamed : Developer {
     <td align="center" width="50%">
       <img src="https://play-lh.googleusercontent.com/0siVZ4ewzoMr0vZmOMmERcRXkSOzgy1GdSxAW1tK4kUDasZ2xGKOYg_RNZmBScfXC3VjMkYJUvcCHfygqBm4=w120" width="72" alt="Zikr icon"/>
       <h3>📿 ذكر: أذكار وتسبيح ودعاء<br/>Zikr</h3>
-      <p>⭐ 4.5 · 👥 20K+ users · 📈 ~1,000 daily active users</p>
+      <p>⭐ 4.7 · 👥 20K+ users · 📈 ~1,000 daily active users</p>
       <p>Full Quran (Madani mushaf, offline) · morning &amp; evening azkar with counters · prayer times &amp; adhan · Qibla compass · tasbeeh · daily reminders.</p>
       <a href="https://play.google.com/store/apps/details?id=com.mohamedabdelaziz.dailyquran"><img src="https://img.shields.io/badge/Google_Play-Download-414141?style=for-the-badge&logo=googleplay&logoColor=white" alt="Get Zikr on Google Play"/></a>
     </td>
